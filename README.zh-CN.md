@@ -4,7 +4,9 @@
 
 SwiftUI 手撕卡包动效，支持 iOS 17+、Swift 6 和 Swift Package Manager。无第三方依赖。
 
-<img src="Docs/Preview.png" width="260" alt="月相示例的卡包与撕封起点">
+<a href="https://raw.githubusercontent.com/meng-baijiu/FoilPackKit/main/Docs/Opening.mp4"><img src="Docs/Opening.gif" width="270" alt="月相卡包从手动撕封、断开回弹到第一张卡翻面的实录"></a>
+
+[▶ 观看完整开包与五张翻卡实录](https://raw.githubusercontent.com/meng-baijiu/FoilPackKit/main/Docs/Opening.mp4) · iPhone 模拟器 · 原速 · 无声 MP4
 
 从封口亮点向右慢拉，松手时保留进度。最后一段阻力加大，封条弹飞、袋身回弹，卡背随即弹出。轻点翻面，依次查看五张卡片。支持普通、烫金和镭射卡面。
 
