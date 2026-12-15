@@ -8,9 +8,9 @@ SwiftUI 手撕卡包与翻卡动效。慢拉撕封，松手暂停，最后一段
 
 **iOS 17+ · Swift 6 · Swift Package Manager · [MIT](LICENSE)**
 
-<a href="https://raw.githubusercontent.com/meng-baijiu/FoilPackKit/main/Docs/Opening.mp4"><img src="Docs/Opening.gif" width="270" alt="Drag to tear the lunar pack, release the seal and flip the first card"></a>
+<a href="https://raw.githubusercontent.com/meng-baijiu/FoilPackKit/main/Docs/Opening.mp4"><img src="Docs/Opening.gif" width="270" alt="Drag to tear the lunar pack, release the seal and flip all five cards"></a>
 
-[▶ Watch the full five-card reveal](https://raw.githubusercontent.com/meng-baijiu/FoilPackKit/main/Docs/Opening.mp4) · iPhone simulator · real time · silent MP4
+[Download the full video (6.3 MB)](https://raw.githubusercontent.com/meng-baijiu/FoilPackKit/main/Docs/Opening.mp4) · iPhone simulator · real time · silent MP4
 
 ## Try the demo
 
